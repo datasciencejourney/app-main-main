@@ -152,7 +152,7 @@ const Contact = () => {
                       onChange={handleInputChange}
                       required
                       className="w-full bg-white/5 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:border-cyan-400 focus:outline-none transition-colors duration-300"
-                      placeholder="John Doe"
+                      placeholder=""
                     />
                   </div>
                   <div>
@@ -166,7 +166,7 @@ const Contact = () => {
                       onChange={handleInputChange}
                       required
                       className="w-full bg-white/5 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:border-cyan-400 focus:outline-none transition-colors duration-300"
-                      placeholder="john@example.com"
+                      placeholder=""
                     />
                   </div>
                 </div>
@@ -182,7 +182,7 @@ const Contact = () => {
                     onChange={handleInputChange}
                     required
                     className="w-full bg-white/5 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:border-cyan-400 focus:outline-none transition-colors duration-300"
-                    placeholder="Project Collaboration"
+                    placeholder=""
                   />
                 </div>
                 
@@ -197,7 +197,7 @@ const Contact = () => {
                     required
                     rows={5}
                     className="w-full bg-white/5 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:border-cyan-400 focus:outline-none transition-colors duration-300 resize-none"
-                    placeholder="Tell me about your project or idea..."
+                    placeholder=""
                   ></textarea>
                 </div>
                 
